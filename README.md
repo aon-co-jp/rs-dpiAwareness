@@ -127,7 +127,7 @@ DPI認識: PerMonitorV2(希望 PerMonitorV2、設定しました) / DPI awarenes
 
 ---
 
-作者 / Author: 石 塚 正 浩（MASAHIRO ISHIZUKA） (https://github.com/aon-co-jp)
+作者 / Author: MASAHIRO ISHIZUKA (https://github.com/aon-co-jp)
 
 ## API 方針: REST 全廃・gRPC / Connect へ (2026-11-04)
 
